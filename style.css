@@ -634,3 +634,110 @@ body {
 @media (max-width: 768px) {
    
 }
+/* ============================================
+   เพิ่มโค้ดนี้ต่อท้ายไฟล์ style.css ทั้งหมด (ห้ามวางแทรกกลาง)
+   ============================================ */
+
+@media (max-width: 768px) {
+
+  /* ---------- Header ---------- */
+  .header{
+    flex-wrap: wrap;
+    height: auto;
+    padding: 20px 16px;
+  }
+  .header h1{
+    font-size: 22px;
+  }
+  .header p{
+    font-size: 14px;
+  }
+  .Navbar{
+    margin-left: 0;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .nav{
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  /* ---------- Search / Book-hotel ---------- */
+  .content{
+    padding: 20px;
+  }
+  .content h1{
+    font-size: 22px;
+  }
+  .content p{
+    font-size: 15px;
+  }
+  .Book-hotel{
+    flex-direction: column;
+    height: auto;
+    gap: 12px;
+  }
+  .field-group input{
+    font-size: 16px;
+    padding: 10px;
+  }
+  .search-btn{
+    width: 100%;
+    height: 48px;
+  }
+
+  /* ---------- Room results grid ---------- */
+  .content-2, .content-3{
+    padding: 0 16px;
+  }
+  #roomResults{
+    grid-template-columns: 1fr; /* จุดสำคัญที่สุด: บังคับ 3 คอลัมน์ทำให้จอล้น */
+  }
+  .room-card{
+    height: auto;
+  }
+
+  /* ---------- Booking form (payment) ---------- */
+  .header-form-pay{
+    width: 100%;
+    margin: 16px auto;
+    padding: 16px;
+  }
+  .container-header-form{
+    width: 100%;
+    flex-direction: column;
+    height: auto;
+    gap: 12px;
+  }
+  .informaiton{
+    flex-direction: column;
+  }
+  .informaiton input{
+    width: 100%;
+  }
+
+  /* ---------- Booking list cards ---------- */
+  .form-booking{
+    flex-direction: column;
+    height: auto;
+    gap: 12px;
+  }
+  .contaner-booking{
+    width: 100%;
+    height: auto;
+  }
+  .btn{
+    width: 100%;
+    margin-left: 0;
+  }
+  .pick-3 p{
+    width: 100%;
+  }
+
+  /* ---------- Confirmation popup ---------- */
+  #confie{
+    width: 85%;
+  }
+}
