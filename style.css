@@ -3,7 +3,9 @@
     padding: 0;
     box-sizing: border-box;
 }
-
+html {
+    background-color: #f1ebe3;
+}
 
 body {
     width: 100%;
@@ -628,4 +630,7 @@ body {
 .status-cancelled {
   background-color: #999 !important;
   color: #fff;
+}
+@media (max-width: 768px) {
+   
 }
